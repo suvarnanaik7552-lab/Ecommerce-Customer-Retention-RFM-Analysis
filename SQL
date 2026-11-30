@@ -1,0 +1,1 @@
+SQL queries, data quality checks, relationship validation, and RFM analysis.
